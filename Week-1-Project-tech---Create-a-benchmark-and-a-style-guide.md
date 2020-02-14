@@ -1,6 +1,6 @@
 ![Style guide](https://github.com/pepijnkok/blok-tech/issues/1#issue-565175429)
 
-##User intentions
+## User intentions
 
 - looking for a date 
 (travelpartner)
@@ -9,7 +9,7 @@
 - looking for an overview of user 
 activity and interests
 
-##User search
+## User search
 
 - man looking for woman
 - man looking for man
@@ -18,7 +18,7 @@ activity and interests
 - looking for a date
 - looking for a buddy
 
-##User actions
+## User actions
 
 - chatting
 - sending messages
@@ -28,7 +28,7 @@ activity and interests
 - searching
 - filtering
 
-##User interactions
+## User interactions
 
 - list of countries visited
 - list of countries which you still wanna visit
@@ -36,7 +36,7 @@ activity and interests
 - liking
 
 
-###Bronnen: 
+### Bronnen: 
 https://www.misstravel.com
 -Find a travel date
 
