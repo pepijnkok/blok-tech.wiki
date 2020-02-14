@@ -1,4 +1,4 @@
-![](https://github.com/pepijnkok/blok-tech/issues/1)
+![](https://github.com/pepijnkok/blok-tech/blob/master/Screenshot%202020-02-14%20at%2009.20.25.png)
 
 ## User intentions
 
