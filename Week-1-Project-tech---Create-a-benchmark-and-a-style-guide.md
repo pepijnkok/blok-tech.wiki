@@ -38,7 +38,7 @@ activity and interests
 
 ### Bronnen: 
 https://www.misstravel.com
--Find a travel date
+Find a travel date
 
 https://www.tripgiraffe.com
 -Find a travel friend
