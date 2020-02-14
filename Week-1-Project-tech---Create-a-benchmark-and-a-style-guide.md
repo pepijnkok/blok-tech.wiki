@@ -1,4 +1,4 @@
-![Style Guide](https://github.com/pepijnkok/blok-tech/issues/1#issue-565175429)
+![](https://github.com/pepijnkok/blok-tech/issues/1)
 
 ## User intentions
 
