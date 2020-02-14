@@ -1,3 +1,4 @@
+![Style Guide](http://github.com/pepijnkok/blok-tech/issues/1#issue-565175429)
 
 ## User intentions
 
