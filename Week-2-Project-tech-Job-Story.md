@@ -1,0 +1,1 @@
+Wanneer ik op reis ga wil ik graag vergezeld worden door een reispartner zodat ik deze ervaring samen met iemand kan delen.
