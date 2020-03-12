@@ -1,6 +1,18 @@
 ## Looping
 
 are used to repeatedly run a block of code - until a certain condition is met.
+- For
+- While
+- do-while
+- for in
+-for of
+
+while(x<5) 
+(x<5) is de condition
+for loop heeft een duidelijk einde
+while loop doe dit totdat het vals is 
+
+
 
 ## Higher-Order Functions
 
