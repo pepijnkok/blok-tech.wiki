@@ -12,7 +12,7 @@ PE differs from Graceful Degradation (GD) in that GD is the journey from complex
 
 Bron: https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/ 
 
-# 
+# Project tech Create a benchmark and a style guide
 
 ### User intentions
 
@@ -42,7 +42,7 @@ activity and interests
 - searching
 - filtering
 
-## User interactions
+### User interactions
 
 - list of countries visited
 - list of countries which you still wanna visit
