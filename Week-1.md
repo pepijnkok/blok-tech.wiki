@@ -1,4 +1,4 @@
-#  Front-end Progressive Enhancement
+#  Front-end development - Progressive Enhancement
 
 Progressive Enhancement (PE) is the principle of starting with a rock-solid foundation and then adding enhancements to it if you know certain visiting user-agents can handle the improved experience.
 
