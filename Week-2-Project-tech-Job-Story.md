@@ -8,3 +8,7 @@ Ik heb mijn feedback aan medestudenten en leraren laten zien en feedback gevraag
 
 ### Job Story versie 2
 Als ik een persoon aan het bekijken ben wil ik hun culturele interesses zien zodat ik deze kan liken of disliken.
+
+# 
+[[images/IMG_4149.PNG]]
+[[images/IMG_4147.PNG]]
