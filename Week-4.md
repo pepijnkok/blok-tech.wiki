@@ -1,4 +1,6 @@
-## Looping
+# Front-end development
+
+### Looping
 
 are used to repeatedly run a block of code - until a certain condition is met.
 - For
@@ -14,7 +16,7 @@ while loop doe dit totdat het vals is
 
 
 
-## Higher-Order Functions
+### Higher-Order Functions
 
  A Higher-Order function is a function that receives a function as an argument or returns the function as output.
 
