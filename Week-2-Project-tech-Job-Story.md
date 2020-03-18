@@ -3,7 +3,7 @@
 ### Job Story versie 1
 Wanneer ik op reis ga wil ik graag vergezeld worden door een reispartner die dezelfde culturele interesses als ik heb, zodat ik naar mijn gewenste bestemming op reis kan gaan en deze ervaring samen met iemand kan delen.
 
-#### Feedback
+##### Feedback
 Ik heb mijn feedback aan medestudenten en leraren laten zien en feedback gevraagd. Hier kwam al snel uit dat mijn Job Story veelste lang was. Hierom heb ik mijn Job Story ingekort en duidelijker gemaakt tot het volgende:
 
 ### Job Story versie 2
