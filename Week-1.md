@@ -10,7 +10,7 @@ Bij Visual Studio Code zitten veel packages automatisch geïnstalleerd, ik heb e
 - HTML Preview
 
 ### Auto Rename Tag
-De Auto Rename Tag verandert automatisch beide tags. Dus als je bijvoorbeeld de ```HTML <h1> ``` edit dan edit hij ook gelijk de </h1>. Hierdoor blijven de tags altijd gelijk aan elkaar wat erg fijn is en fouten kan voorkomen.
+De Auto Rename Tag verandert automatisch beide tags. Dus als je bijvoorbeeld de ``` <h1> ``` edit dan edit hij ook gelijk de ``` </h1> ```. Hierdoor blijven de tags altijd gelijk aan elkaar wat erg fijn is en fouten kan voorkomen.
 
 ### EJS language support
 Hierdoor herkent Visual Studio Code EJS en voorkomt het dat de code rood aankleurt omdat de de editor de code niet herkent.
