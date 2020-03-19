@@ -11,9 +11,9 @@ Als ik een persoon aan het bekijken ben wil ik hun culturele interesses zien zod
 
 # Project tech Schetsen
 Matching met mensen scherm:
-[[images/IMG_4149.PNG]]
-Als alle mensen op zijn krijg je het volgende scherm:
 [[images/IMG_4147.PNG]]
+Als alle mensen op zijn krijg je het volgende scherm:
+[[images/IMG_4149.PNG]]
 
 ### Responsive website
 
