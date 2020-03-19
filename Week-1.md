@@ -1,3 +1,24 @@
+# Editors 
+
+Ik ben van Brackets overgestapt naar  Visual Studio Code sinds het begin van het schooljaar. Dit heb ik gedownload omdat het goed werd aangeraden en het ook ideaal samenwerkt met GitHub. Ik vind Visual Studio Code erg fijn werken en ben ook snel aan alles gewend geraakt.!
+
+### Packages
+Bij Visual Studio Code zitten veel packages automatisch geïnstalleerd, ik heb er zelf nog 3 extra geïnstalleerd die ik erg fijn vind.
+
+- Auto Rename Tag
+- EJS language support
+- HTML Preview
+
+### Auto Rename Tag
+De Auto Rename Tag verandert automatisch beide tags. Dus als je bijvoorbeeld de <h1> edit dan edit hij ook gelijk de </h1>. Hierdoor blijven de tags altijd gelijk aan elkaar wat erg fijn is en fouten kan voorkomen.
+
+### EJS language support
+Hierdoor herkent Visual Studio Code EJS en voorkomt het dat de code rood aankleurt omdat de de editor de code niet herkent.
+
+### HTML Preview
+Met deze extensie kan ik mijn HTML file bekijken terwijl ik deze edit. Dit kan erg fijn zijn omdat ik dan niet steeds zelf in de browser de veranderingen
+
+
 #  Front-end development
 
 ###  Progressive Enhancement
