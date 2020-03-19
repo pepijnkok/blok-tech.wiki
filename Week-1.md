@@ -72,17 +72,6 @@ activity and interests
 - liking
 
 
-### Bronnen: 
-https://www.misstravel.com
-- Find a travel date
-
-https://www.tripgiraffe.com
-- Find a travel friend
-
-https://www.travelfriend.com
-- Find travel friends
-
-https://www.tinder.com
-- Swipe
+# Style guide
 
 
