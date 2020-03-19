@@ -72,6 +72,24 @@ activity and interests
 - liking
 
 
-# Style guide
+# Style Guide
+
+![Style guide + benchmark2](https://user-images.githubusercontent.com/59015908/77124365-f8a26700-6a42-11ea-82e2-4617e4416fb1.png)
+![Style guide + benchmark3](https://user-images.githubusercontent.com/59015908/77124387-02c46580-6a43-11ea-80f3-6800d57fcaee.png)
+![Style guide + benchmark4](https://user-images.githubusercontent.com/59015908/77124384-01933880-6a43-11ea-9edf-d05aa2ff3774.png)
+![Style guide + benchmark5](https://user-images.githubusercontent.com/59015908/77124383-01933880-6a43-11ea-8085-0f5b7c07a8df.png)
+
+# Benchmark Creation
+
+![Style guide + benchmark6](https://user-images.githubusercontent.com/59015908/77124379-ff30de80-6a42-11ea-8a88-499bbc790d44.png)
+![Style guide + benchmark7](https://user-images.githubusercontent.com/59015908/77124376-fe984800-6a42-11ea-9afa-9446253f6ccc.png)
+![Style guide + benchmark8](https://user-images.githubusercontent.com/59015908/77124374-fd671b00-6a42-11ea-94a2-630eb41ba4f1.png)
+![Style guide + benchmark9](https://user-images.githubusercontent.com/59015908/77124373-fcce8480-6a42-11ea-9165-b669bc6cb8c1.png)
+![Style guide + benchmark10](https://user-images.githubusercontent.com/59015908/77124370-fc35ee00-6a42-11ea-8afc-9f09917f716a.png)
+![Style guide + benchmark11](https://user-images.githubusercontent.com/59015908/77124367-fb9d5780-6a42-11ea-8ea1-20a11a90de9d.png)
+
+
+
+
 
 
