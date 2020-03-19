@@ -3,7 +3,7 @@
 Ik ben van Brackets overgestapt naar  Visual Studio Code sinds het begin van het schooljaar. Dit heb ik gedownload omdat het goed werd aangeraden en het ook ideaal samenwerkt met GitHub. Ik vind Visual Studio Code erg fijn werken en ben ook snel aan alles gewend geraakt.!
 
 ### Packages
-Bij Visual Studio Code zitten veel packages automatisch geïnstalleerd, ik heb er zelf nog 3 extra geïnstalleerd die ik erg fijn vind.
+Visual Studio Code heeft veel packages automatisch geïnstalleerd, ik heb er zelf nog 3 extra geïnstalleerd die ik erg fijn vind om mee te werken
 
 - Auto Rename Tag
 - EJS language support
