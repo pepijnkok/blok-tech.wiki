@@ -10,9 +10,11 @@ Ik heb mijn feedback aan medestudenten en leraren laten zien en feedback gevraag
 Als ik een persoon aan het bekijken ben wil ik hun culturele interesses zien zodat ik deze kan liken of disliken.
 
 # Project tech Schetsen
+Matching met mensen scherm:
 [[images/IMG_4149.PNG]]
+Als alle mensen op zijn krijg je het volgende scherm:
 [[images/IMG_4147.PNG]]
 
 ### Wireflow
-![screencapture-file-Users-pepijn-Documents-CMD-Jaar-2-Blok-3-Project-Tech-website-index-html-2020-03-20-00_42_55](https://user-images.githubusercontent.com/59015908/77124687-d65d1900-6a43-11ea-96c3-030e66d00538.png)
 ![screencapture-file-Users-pepijn-Documents-CMD-Jaar-2-Blok-3-Project-Tech-website-index-html-2020-03-20-00_42_29](https://user-images.githubusercontent.com/59015908/77124692-db21cd00-6a43-11ea-8988-8142e1309f9f.png)
+![screencapture-file-Users-pepijn-Documents-CMD-Jaar-2-Blok-3-Project-Tech-website-index-html-2020-03-20-00_42_55](https://user-images.githubusercontent.com/59015908/77124687-d65d1900-6a43-11ea-96c3-030e66d00538.png)
