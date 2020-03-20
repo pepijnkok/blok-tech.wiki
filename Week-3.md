@@ -20,3 +20,23 @@ Hierdoor heb je amper door dat je een template engine gebruikt omdat het niet op
 
 # Keuze
 Ik heb de template engine EJS gekozen. Ik vind EJS erg overzichtelijk en het makkelijkste te leren en te begrijpen. Je kan het toevoegen in een normale HTML pagina en je kan heel duidelijk aangeven wanneer er gebruikt wordt gemaakt van EJS.
+
+# Front-end Development
+
+- Een event is de communicatie tussen de DOM en de javascript.
+
+- Bubbling = bobbelt omhoog naar het bovenste element, de window.
+
+- Click => callback.
+
+ - Var name = “pepijn”
+   Name =”jan”
+   jan overschrijft nu pepijn.
+
+- Een object is een referentie naar een stukje in je geheugen.
+
+- Function = once
+  Once is een referentie
+  (“click”, once);
+
+- Closure zorgt dat hij buiten zijn eigen scope ook bij andere scopes variables kan vinden. 
