@@ -22,7 +22,7 @@ Als alle mensen op zijn krijg je het volgende scherm:
 ![screencapture-file-Users-pepijn-Documents-CMD-Jaar-2-Blok-3-Project-Tech-website-index-html-2020-03-20-00_42_55](https://user-images.githubusercontent.com/59015908/77124687-d65d1900-6a43-11ea-96c3-030e66d00538.png)
 
 # Front-end Development
-
+Huiswerk opdracht, dit stukje code zoekt alle tagName's en stopt ze in een Array.
 ```javascript
  function byTagName(node, tagName) {
    var nodes = [];
