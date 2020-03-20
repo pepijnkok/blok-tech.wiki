@@ -20,3 +20,31 @@ Als alle mensen op zijn krijg je het volgende scherm:
 ![screencapture-file-Users-pepijn-Documents-CMD-Jaar-2-Blok-3-Project-Tech-website-index-html-2020-03-20-00_42_29](https://user-images.githubusercontent.com/59015908/77124692-db21cd00-6a43-11ea-8988-8142e1309f9f.png)
 
 ![screencapture-file-Users-pepijn-Documents-CMD-Jaar-2-Blok-3-Project-Tech-website-index-html-2020-03-20-00_42_55](https://user-images.githubusercontent.com/59015908/77124687-d65d1900-6a43-11ea-96c3-030e66d00538.png)
+
+# Front-end Development
+
+```javascript
+ function byTagName(node, tagName) {
+   var nodes = [];
+   
+   checkTagName(node, tagName);
+   
+   return nodes;
+   
+   function checkTagName(node, tagName) {
+    var nodeName = node.nodeName;
+    var nodeNameLowerCase = nodeName.toLowerCase();
+    var children = node.childNodes;
+    
+    if(nodeNameLowerCase === tagName) {
+      nodes.push(node);
+    }
+    
+    for(var index = 0; index < children.length; index++) {
+      var child = children[index];
+      
+      checkTagName(child, tagName);
+    }
+  }
+ }
+```
