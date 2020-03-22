@@ -7,6 +7,7 @@ Ik heb onderzoek gedaan naar 3 verschillende template engines die ons aanbevolen
 EJS maakt gebruikt van de volgende tekens om aan te geven dat EJS gebruikt wordt: <% 'code' %>
 ![Screenshot 2020-03-19 at 23 51 14](https://user-images.githubusercontent.com/59015908/77121878-862e8880-6a3c-11ea-9131-1830609bc863.png)
 Hiermee kan ik erg makkelijk de HTML en EJS apart van elkaar houden en overzichtelijk bekijken zonder verward te raken.
+![image](https://user-images.githubusercontent.com/59015908/77266702-83cc6880-6ca0-11ea-9cc9-a82d5f411ced.png)
 
 ### Handlebars
 Handlebars gebruikt de volgende expressions:
