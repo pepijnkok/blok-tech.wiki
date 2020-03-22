@@ -11,7 +11,10 @@ Op de website wordt in het kort uitgelegd wat EJS precies is en inhoud. Ze laten
 
 EJS maakt gebruikt van de volgende tekens om aan te geven dat EJS gebruikt wordt: <% 'code' %>
 ![Screenshot 2020-03-19 at 23 51 14](https://user-images.githubusercontent.com/59015908/77121878-862e8880-6a3c-11ea-9131-1830609bc863.png)
-Hiermee kan ik erg makkelijk de HTML en EJS apart van elkaar houden en overzichtelijk bekijken zonder verward te raken.
+Hiermee kan ik erg makkelijk de HTML en JS apart van elkaar houden en overzichtelijk bekijken zonder verward te raken. Dit is dus ook een ideale template engine om mee te beginnen te werken.
+
+Bron: https://ejs.co/
+
 
 ### Handlebars
 Handlebars gebruikt de volgende expressions:
