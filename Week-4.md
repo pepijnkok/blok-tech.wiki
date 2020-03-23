@@ -22,9 +22,12 @@ De installatie van MongoDB heb ik zelf gevolgd door de stappen van de backend re
 ## Mongoose
 Mongoose provides a straight-forward, schema-based solution to model your application data. It includes built-in type casting, validation, query building, business logic hooks and more, out of the box.
 
-Mongoose installeer je via een terminal met npm install mongoose Daarna zet je meerdere dingen in je eigen code.
+Mongoose installeer je via een terminal met de command: 
+```
+npm install mongoose
+```
 
-Door Mongoose te gebruiken kan je makkelijker schemas maken en gebruiken. Mongoose heeft op dit moment 8 verschillende schema types.
+Door Mongoose te gebruiken kan je schemas maken en gebruiken. Mongoose heeft op dit moment 8 verschillende schema types.
 
 Kleine recap
 Dus MongoDB is een database die jou documenten in collections laat opslaan met een dynamische structuur. Mongoose is een JavaScript bibliotheek die helpt om schemas te definiëren met 'strongly typed data'. Met Mongoose kan je een Model creëren gebaseerd op een specifiek schema.
