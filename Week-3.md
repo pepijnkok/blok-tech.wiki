@@ -51,6 +51,36 @@ Bron: https://pugjs.org/api/getting-started.html
 # Keuze
 Ik heb de template engine EJS gekozen. Ik vind EJS erg overzichtelijk en het makkelijkste te leren en te begrijpen. Je kan het toevoegen in een normale HTML pagina en je kan heel duidelijk aangeven wanneer er gebruikt wordt gemaakt van EJS.
 
+# Packages
+### Body-parser
+ 
+Body-parser extract the entire body portion of an incoming request stream and exposes it on req. body . The middleware was a part of Express.js earlier but now you have to install it separately. This body-parser module parses the JSON, buffer, string and URL encoded data submitted using HTTP POST request.
+
+Installatie:
+```
+npm install body-parser
+```
+### Slug
+
+Slugifies strings, even when they contain Unicode.
+Make strings URL-safe. Hierdoor is elke URL toegangbaar en veilig.
+
+Installatie:
+```
+npm install slug
+```
+
+###Dotenv
+
+The dotenv is a zero-dependency module that loads environment variables from a . env file into process. env . Storing configuration in the environment separate from code is based on the Twelve-Factor App methodology
+
+Installatie:
+```
+npm install dotenv
+```
+
+Bronnen: https://www.npmjs.com/package/dotenv https://www.npmjs.com/package/slug  https://www.npmjs.com/package/body-parser
+
 # Front-end Development
 
 - Een event is de communicatie tussen de DOM en de javascript.
