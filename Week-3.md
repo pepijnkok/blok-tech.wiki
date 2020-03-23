@@ -13,8 +13,12 @@ EJS maakt gebruikt van de volgende tekens om aan te geven dat EJS gebruikt wordt
 ![Screenshot 2020-03-19 at 23 51 14](https://user-images.githubusercontent.com/59015908/77121878-862e8880-6a3c-11ea-9131-1830609bc863.png)
 Hiermee kan ik erg makkelijk de HTML en JS apart van elkaar houden en overzichtelijk bekijken zonder verward te raken. Dit is dus ook een ideale template engine om mee te beginnen te werken.
 
-Bron: https://ejs.co/
+Het installeren is ook heel makkelijk door middel van:
+```
+$ npm install ejs
+```
 
+Bron: https://ejs.co/
 
 ## Handlebars
 Handlebars is een simpele templating language.
