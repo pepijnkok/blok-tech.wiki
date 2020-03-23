@@ -63,16 +63,24 @@ npm install body-parser
 ### Slug
 
 Slugifies strings, even when they contain Unicode.
-Make strings URL-safe. Hierdoor is elke URL toegangbaar en veilig.
+Make strings URL-safe. Hierdoor is elke URL toegangbaar en veilig. 
+Dit is erg handig voor mijn project omdat ik hierdoor geen errors zal krijgen dat de URL's onveilig zijn of het niet doen.
 
 Installatie:
 ```
 npm install slug
 ```
 
-###Dotenv
+### Dotenv
 
 The dotenv is a zero-dependency module that loads environment variables from a . env file into process. env . Storing configuration in the environment separate from code is based on the Twelve-Factor App methodology
+
+Een dotenv file heb je altijd nodig, in deze file zet je de volgende informatie voor jezelf neer:
+```
+DB_HOST=localhost
+DB_PORT=3000
+DB_NAME=mymdatabase
+```
 
 Installatie:
 ```
