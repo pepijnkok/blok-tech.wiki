@@ -2,12 +2,15 @@
 ### MongoDB vs Mongoose
 ![databases](https://user-images.githubusercontent.com/59015908/77268675-fc362800-6ca6-11ea-9a42-f28e7fd36afc.png)
 
-Ik heb gekeken naar de database MongoDB en de extensie Mongoose, hieronder laat ik mijn bevindingen zien en mijn uiteindelijke keuze.
+Ik heb gekeken naar de database MongoDB en de extensie Mongoose en hoe dit samenwerkt met Nodejs en waarom mensen met Nodejs vaak voor MongoDB kiezen.
 
-MongoDB en Mongoose worden veel samen gebruikt met Nodejs omdat een het een van de eerste wereldwijde bekende NoSQL solutie is. 
+MongoDB wordt veel samen gebruikt met Nodejs omdat een het een van de eerste wereldwijde bekende NoSQL solutie is.
+Mongoose lijkt weer meer op een SQL doordat het gestructureerd is met schema's.
+
+SQL databases are table based databases whereas NoSQL databases can be document based, key-value pairs, graph databases. SQL databases are vertically scalable while NoSQL databases are horizontally scalable. SQL databases have a predefined schema whereas NoSQL databases use dynamic schema for unstructured data.
+Bron: https://www.guru99.com/sql-vs-nosql.html
+ 
 MongoDB kan je op twee manieren gebruiken, lokaal of in de cloud, met MongoDB Atlas.
-
-Wat er op de MongoDb site zelf stond:
 
 MongoDB is a general purpose, document-based, distributed database built for modern application developers and for the cloud era. No database makes you more productive.
 
