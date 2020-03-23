@@ -1,10 +1,10 @@
 # Onderzoek database
 ### MongoDB vs Mongoose
+![databases](https://user-images.githubusercontent.com/59015908/77268675-fc362800-6ca6-11ea-9a42-f28e7fd36afc.png)
+
 Ik heb gekeken naar de database MongoDB en de extensie Mongoose, hieronder laat ik mijn bevindingen zien en mijn uiteindelijke keuze.
 
-MongoDB
-MongoDB logo
-
+MongoDB en Mongoose worden veel samen gebruikt met Nodejs omdat een het een van de eerste wereldwijde bekende NoSQL solutie is. 
 MongoDB kan je op twee manieren gebruiken, lokaal of in de cloud, met MongoDB Atlas.
 
 Wat er op de MongoDb site zelf stond:
