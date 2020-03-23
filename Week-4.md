@@ -27,13 +27,10 @@ Mongoose installeer je via een terminal met de command:
 npm install mongoose
 ```
 
-Door Mongoose te gebruiken kan je schemas maken en gebruiken. Mongoose heeft op dit moment 8 verschillende schema types.
+Door Mongoose te gebruiken kan je schemas maken en gebruiken. Mongoose heeft op dit moment 8 verschillende schema types. Dit kan erg handig en overzichtelijk zijn omdat je je data voor gestructureerd is en je dit niet zelf hoeft te doen.
 
-Kleine recap
-Dus MongoDB is een database die jou documenten in collections laat opslaan met een dynamische structuur. Mongoose is een JavaScript bibliotheek die helpt om schemas te definiëren met 'strongly typed data'. Met Mongoose kan je een Model creëren gebaseerd op een specifiek schema.
-
-Mijn keuze
-Na het installeren en gebruiken van MongoDB dacht ik dat het handig was om te kijken hoe Mongoose werkte, misschien vond ik dit wel fijner. Tijdens de download van Mongoose is het mij niet gelukt om deze te koppelen en hier dus mee te werken. Dit vond ik zelf jammer omdat ik al van klasgenoten had gehoord dat zij zelf Mongoose ook fijner vonden. Maar ik heb uiteindelijk ook goed met MongoDB kunnen werken en ik zie hier ook nog goed de ingevoerde gegevens terug, het duurt alleen wat langer voordat ik deze heb gevonden.
+## Keuze
+Nadat ik MongoDB had geïnstalleerd raadde klasgenoten van mij aan om naar Mongoose te kijken omdat dit makkelijk te gebruiken en te begrijpen is. Ik heb het zelf nu geïnstalleerd en ik vind het erg makkelijk te gebruiken en te begrijpen. Ik vind het voor nu fijner werken dan MongoDB zelf en gebruik Mongoose dus nog voor dit project.
 
 Bronnen: https://mongoosejs.com/docs/index.html https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527 https://www.mongodb.com https://www.guru99.com/sql-vs-nosql.html
 
