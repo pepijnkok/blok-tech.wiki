@@ -22,6 +22,10 @@ Het gebruikt een template en een input object om HTML te genereren of andere tex
 Handlebars templates zien eruit als normale text met de Handlebars expressions.
 Handlebars gebruikt de volgende expressions: {{ wat content, gevolgd door een }}.
 ![Screenshot 2020-03-19 at 23 47 11](https://user-images.githubusercontent.com/59015908/77121638-f5f04380-6a3b-11ea-8474-ef8b53eb8e5d.png)
+
+De installatie van Handlebars vond ik erg verwarrend en ik snap ook niet precies wat ik moest doen. Er werden termen gebruikt waar ik nog niet bekend mee ben en dus ook niet weet wat ik precies moest doen.
+![Screenshot 2020-03-23 at 01 01 31](https://user-images.githubusercontent.com/59015908/77267106-d6f2eb00-6ca1-11ea-82b7-9ae88161e9ec.png)
+
 Er wordt bij Handlebars veel gebruik gemaakt van nesten. Ik vind ook dit erg verwarrend om te zien omdat ik zelf nog niet eens goed weet hoe de semantiek van Javascript in elkaar zit en het door dit nesten van Handlebar alleen maar verwarrender wordt.
 
 ## Pug
