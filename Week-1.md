@@ -2,15 +2,20 @@
 
 Ik ben van Brackets overgestapt naar  Visual Studio Code sinds het begin van het schooljaar. Dit heb ik gedownload omdat het goed werd aangeraden en het ook ideaal samenwerkt met GitHub. Ik vind Visual Studio Code erg fijn werken en ben ook snel aan alles gewend geraakt.!
 
-### Packages
-Visual Studio Code heeft veel packages automatisch geïnstalleerd, ik heb er zelf nog 3 extra geïnstalleerd die ik erg fijn vind om mee te werken
+### Extentions
+Visual Studio Code heeft veel extentions automatisch geïnstalleerd, ik heb onderzoek gedaan naar de populare extensions van Visual Studio Code en degene die handig voor mij leken ook geïnstalleerd.
+
+Bron: https://www.ubuntupit.com/best-visual-studio-code-extensions-for-programmers/
 
 - Auto Rename Tag
 - EJS language support
 - HTML Preview
+- Code Spell Checker
 
 ### Auto Rename Tag
 De Auto Rename Tag verandert automatisch beide tags. Dus als je bijvoorbeeld de ``` <h1> ``` edit dan edit hij ook gelijk de ``` </h1> ```. Hierdoor blijven de tags altijd gelijk aan elkaar wat erg fijn is en fouten kan voorkomen.
+
+![image](https://user-images.githubusercontent.com/59015908/77268014-d3ad2e80-6ca4-11ea-817f-d599afd220c9.png)
 
 ### EJS language support
 Hierdoor herkent Visual Studio Code EJS en voorkomt het dat de code rood aankleurt omdat de de editor de code niet herkent.
@@ -18,6 +23,12 @@ Hierdoor herkent Visual Studio Code EJS en voorkomt het dat de code rood aankleu
 ### HTML Preview
 Met deze extensie kan ik mijn HTML file bekijken terwijl ik deze edit. Dit kan erg fijn zijn omdat ik dan niet steeds zelf in de browser de veranderingen
 
+### Code Spell Checker
+Deze extensie checkt je spelling in reguliere HTML code, maar ook in Javascript. Dus als iets in camelCase verkeerd is geschreven zie je dit gelijk. Ook als je een functie verkeerd heb geschreven wordt dit gelijk aangetoond.
+
+![image](https://user-images.githubusercontent.com/59015908/77268323-cf354580-6ca5-11ea-9d0f-d2273905be00.png)
+
+Dit is erg handig omdat je hier veel tijd mee bespaart om zelf te kijken of je iets verkeerd heb getypt.
 
 #  Front-end development
 
