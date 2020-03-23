@@ -29,10 +29,20 @@ De installatie van Handlebars vond ik erg verwarrend en ik snap ook niet precies
 
 Er wordt bij Handlebars veel gebruik gemaakt van nesten. Ik vind ook dit erg verwarrend om te zien omdat ik zelf nog niet eens goed weet hoe de semantiek van Javascript in elkaar zit en het door dit nesten van Handlebar alleen maar verwarrender wordt.
 
+Bron: https://handlebarsjs.com/guide/#what-is-handlebars
+
 ## Pug
-Pug gebruikt zijn eigen expression 'pug':
+Het algemene rendering process van Pug is simpel, pug.compile() compiled de Pug source code in een Javascript functie die een data object (genaamd "locals") als een argument neemt. Call die functie met je data en het zal een string van HTML met je gerenderde data teruggeven.
+Pug gebruikt dus zijn eigen expression 'pug':
 ![Screenshot 2020-03-19 at 21 59 35](https://user-images.githubusercontent.com/59015908/77114511-eddcd780-6a2c-11ea-95ab-7432f5041434.png)
-Hierdoor heb je amper door dat je een template engine gebruikt omdat het niet opvalt. Ik vind dit erg verwarrend omdat ik zelf nog niet zo goed met Javascript ben en hierdoor Pug en Javascript door elkaar zal halen.
+Hierdoor heb je amper door dat je een template engine gebruikt omdat het niet opvalt. Ik vind dit erg verwarrend omdat ik zelf nog niet zo goed met Javascript ben en hierdoor Pug en Javascript door elkaar zal halen. Pug kan later erg handig zijn als ik meer ervaren met Javascript ben.
+
+Het installeren gaat dan wel weer heel makkelijk door middel van:
+```
+$ npm install pug
+```
+
+Bron: https://pugjs.org/api/getting-started.html
 
 # Keuze
 Ik heb de template engine EJS gekozen. Ik vind EJS erg overzichtelijk en het makkelijkste te leren en te begrijpen. Je kan het toevoegen in een normale HTML pagina en je kan heel duidelijk aangeven wanneer er gebruikt wordt gemaakt van EJS.
