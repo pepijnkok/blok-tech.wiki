@@ -48,7 +48,7 @@ $ npm install pug
 
 Bron: https://pugjs.org/api/getting-started.html
 
-# Keuze
+## Keuze
 Ik heb de template engine EJS gekozen. Ik vind EJS erg overzichtelijk en het makkelijkste te leren en te begrijpen. Je kan het toevoegen in een normale HTML pagina en je kan heel duidelijk aangeven wanneer er gebruikt wordt gemaakt van EJS.
 
 # Packages
