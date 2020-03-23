@@ -8,23 +8,18 @@ MongoDB wordt veel samen gebruikt met Nodejs omdat een het een van de eerste wer
 Mongoose lijkt weer meer op een SQL doordat het gestructureerd is met schema's.
 
 SQL databases are table based databases whereas NoSQL databases can be document based, key-value pairs, graph databases. SQL databases are vertically scalable while NoSQL databases are horizontally scalable. SQL databases have a predefined schema whereas NoSQL databases use dynamic schema for unstructured data.
-Bron: https://www.guru99.com/sql-vs-nosql.html
- 
-MongoDB kan je op twee manieren gebruiken, lokaal of in de cloud, met MongoDB Atlas.
 
+## MongoDB 
 MongoDB is a general purpose, document-based, distributed database built for modern application developers and for the cloud era. No database makes you more productive.
 
-Ik ben verder gaan kijken op de website onder het kopje learn en daarna What is MongoDB?.
+MongoDB kan je op twee manieren gebruiken, lokaal of in de cloud, met MongoDB Atlas.
 
-Hier laten ze een tutorial zien van hoe MongoDB werkt en hoe je de code van de database kan implementeren in je eigen code. Ook had ik gekozen voor de MongoDB versie die lokaal draait en niet de Atlas versie. Hier heb ik voor gekozen omdat je voor de online versie altijd wifi nodig hebt en op het moment dat ik mijn database wil laten draaien en mijn wifi doet het niet, ik geen data kan ophalen.
+Hier wordt laten zien hoe MongoDB werkt en hoe je de code van de database kan implementeren in je eigen code. Ook heb ik gekozen voor de MongoDB versie die lokaal op mijn laptop draait en niet de Atlas versie. Dit vind ik zelf handiger omdat ik al mijn schoolwerk op mijn laptop doe en niet overal altijd internet op mijn laptop heb.
+Hierdoor kan ik mijn database aan laten staan en nog steeds data kunnen ophalen.
 
-De installatie van MongoDB heb ik aan de hand van een gebruiksaanwijzing van het vak backend development gedaan. Dit ging niet vlekkeloos. Bij mij kon ik al na een paar commands niet meer verder, mijn terminal herkende de command mongod niet. Dus ben ik verder op Google gaan kijken, verder was dit bij andere studenten namelijk wel gewoon gelukt.
+De installatie van MongoDB heb ik zelf gevolgd door de stappen van de backend repository op Github te volgen. Na de installatie herkende MongoDB de commands: 'mongo' en 'mongod' niet terwijl er in de stappen stond dat ik deze nu moest gebruiken. Ik heb de leraar gevraagd wat er hier mis ging en hij raadde mij aan om MongoDB lokaal te installeren. Ik heb MongoDB community gedownload met mongo homebrew omdat een klasgenoot van mij dit aanraadde omdat dit voor haar een werkende oplossing was.
 
-Mongoose
-Mongoose logo
-
-Wat er op de Mongoose site zelf stond:
-
+## Mongoose
 Mongoose provides a straight-forward, schema-based solution to model your application data. It includes built-in type casting, validation, query building, business logic hooks and more, out of the box.
 
 Mongoose installeer je via een terminal met npm install mongoose Daarna zet je meerdere dingen in je eigen code.
@@ -37,7 +32,7 @@ Dus MongoDB is een database die jou documenten in collections laat opslaan met e
 Mijn keuze
 Na het installeren en gebruiken van MongoDB dacht ik dat het handig was om te kijken hoe Mongoose werkte, misschien vond ik dit wel fijner. Tijdens de download van Mongoose is het mij niet gelukt om deze te koppelen en hier dus mee te werken. Dit vond ik zelf jammer omdat ik al van klasgenoten had gehoord dat zij zelf Mongoose ook fijner vonden. Maar ik heb uiteindelijk ook goed met MongoDB kunnen werken en ik zie hier ook nog goed de ingevoerde gegevens terug, het duurt alleen wat langer voordat ik deze heb gevonden.
 
-Bronnen: https://mongoosejs.com/docs/index.html https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527 https://www.mongodb.com
+Bronnen: https://mongoosejs.com/docs/index.html https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527 https://www.mongodb.com https://www.guru99.com/sql-vs-nosql.html
 
 
 # Front-end development
