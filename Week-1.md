@@ -6,7 +6,6 @@ Ik ben van Brackets overgestapt naar  Visual Studio Code sinds het begin van het
 Visual Studio Code heeft veel extentions automatisch geïnstalleerd, ik heb onderzoek gedaan naar de populare extensions van Visual Studio Code en degene die handig voor mij leken ook geïnstalleerd.
 
 Bron: https://www.ubuntupit.com/best-visual-studio-code-extensions-for-programmers/
-
 Bron: https://scotch.io/bar-talk/22-best-visual-studio-code-extensions-for-web-development
 
 - Auto Rename Tag
