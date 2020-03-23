@@ -17,7 +17,10 @@ Bron: https://ejs.co/
 
 
 ## Handlebars
-Handlebars gebruikt de volgende expressions:
+Handlebars is een simpele templating language.
+Het gebruikt een template en een input object om HTML te genereren of andere text formats. 
+Handlebars templates zien eruit als normale text met de Handlebars expressions.
+Handlebars gebruikt de volgende expressions: {{ wat content, gevolgd door een }}.
 ![Screenshot 2020-03-19 at 23 47 11](https://user-images.githubusercontent.com/59015908/77121638-f5f04380-6a3b-11ea-8474-ef8b53eb8e5d.png)
 Er wordt bij Handlebars veel gebruik gemaakt van nesten. Ik vind ook dit erg verwarrend om te zien omdat ik zelf nog niet eens goed weet hoe de semantiek van Javascript in elkaar zit en het door dit nesten van Handlebar alleen maar verwarrender wordt.
 
