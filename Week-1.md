@@ -7,6 +7,8 @@ Visual Studio Code heeft veel extentions automatisch geïnstalleerd, ik heb onde
 
 Bron: https://www.ubuntupit.com/best-visual-studio-code-extensions-for-programmers/
 
+Bron: https://scotch.io/bar-talk/22-best-visual-studio-code-extensions-for-web-development
+
 - Auto Rename Tag
 - EJS language support
 - HTML Preview
