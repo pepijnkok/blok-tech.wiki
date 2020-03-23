@@ -1,5 +1,5 @@
 # Onderzoek database
-### MongoDB vs Mongoose
+### MongoDB, Mongoose en Nodejs
 ![databases](https://user-images.githubusercontent.com/59015908/77268675-fc362800-6ca6-11ea-9a42-f28e7fd36afc.png)
 
 Ik heb gekeken naar de database MongoDB en de extensie Mongoose en hoe dit samenwerkt met Nodejs en waarom mensen met Nodejs vaak voor MongoDB kiezen.
